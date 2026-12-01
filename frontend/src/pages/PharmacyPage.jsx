@@ -1,7 +1,7 @@
 import React, { useState, useRef, useCallback, useEffect } from 'react';
 import LoadingSpinner from '../components/common/LoadingSpinner';
 
-const API_URL = process.env.REACT_APP_API_URL || 'http://localhost:5001';
+const API_URL = process.env.REACT_APP_API_URL || (process.env.NODE_ENV === 'production' ? '' : 'http://localhost:5001');
 
 /* ── SVG Icons ────────────────────────────────────────────── */
 const IconCamera = () => (

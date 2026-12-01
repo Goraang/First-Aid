@@ -6,7 +6,7 @@ import {
   ChevronRight, Edit2, Check, X, FileText, Heart, AlertCircle, Loader2, Award
 } from 'lucide-react';
 
-const API_URL = process.env.REACT_APP_API_URL || 'http://localhost:5001';
+const API_URL = process.env.REACT_APP_API_URL || (process.env.NODE_ENV === 'production' ? '' : 'http://localhost:5001');
 
 const ProfilePage = () => {
   const { user } = useContext(AuthContext);
